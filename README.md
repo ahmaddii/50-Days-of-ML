@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🚀 100 Days of Machine Learning
+# 🚀 50 Days of Machine Learning
 
 ### Building a strong ML foundation, one day at a time.
 
@@ -32,7 +32,7 @@
 
 ## 📖 About This Repository
 
-Welcome to my **100 Days of Machine Learning** journey! This repo is a daily, hands-on log of learning ML from the ground up — not just finishing a checklist, but truly understanding the *why* behind every algorithm.
+Welcome to my **50 Days of Machine Learning** journey! This repo is a daily, hands-on log of learning ML from the ground up — not just finishing a checklist, but truly understanding the *why* behind every algorithm.
 
 Each day includes:
 
